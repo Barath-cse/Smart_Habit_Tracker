@@ -1,0 +1,33 @@
+// ─── Firestore Security Rules for Smart Habit Tracker ─────────────────────────
+// Deploy these rules in Firebase Console → Firestore → Rules
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Helper functions ────────────────────────────────────────────────────────
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // ── users collection ────────────────────────────────────────────────────────
+    match /users/{userId} {
+      // A user can only read and write their own document
+      allow read, write: if isOwner(userId);
+
+      // ── habits sub-collection ──────────────────────────────────────────────
+      match /habits/{habitId} {
+        allow read, write: if isOwner(userId);
+
+        // ── logs sub-collection ──────────────────────────────────────────────
+        match /logs/{logId} {
+          allow read, write: if isOwner(userId);
+        }
+      }
+    }
+  }
+}

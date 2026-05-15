@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio
+*.iml
+.idea/
+.vscode/
+*.ipr
+*.iws
+*.swp
+*.bak
+
+# Build artifacts
+app/build/
+*.apk
+*.aab
+
+# Local configuration
+local.properties
+.DS_Store
+
+# Firebase (Sensitive - instruction in README instead)
+app/google-services.json
+
+# Keystore & Signing
+*.jks
+*.keystore
+signing.properties
+
+# Captures and logs
+/captures
+/logs
+.externalNativeBuild
+.cxx
+
+# Backup files
+*.tmp
+*.old

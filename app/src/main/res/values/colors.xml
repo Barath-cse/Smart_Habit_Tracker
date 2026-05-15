@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Brand Colors ───────────────────────────────────────────────────── -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#5A55D2</color>
+    <color name="primary_light">#8B7CF7</color>
+    <color name="accent">#FF6B6B</color>
+
+    <!-- ── Background ─────────────────────────────────────────────────────── -->
+    <color name="background">#F8F7FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0EEFF</color>
+
+    <!-- ── Text ───────────────────────────────────────────────────────────── -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B6B8A</color>
+    <color name="text_hint">#AAAACC</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- ── Category Colors ────────────────────────────────────────────────── -->
+    <color name="category_health">#4CAF50</color>
+    <color name="category_study">#2196F3</color>
+    <color name="category_fitness">#FF5722</color>
+    <color name="category_productivity">#9C27B0</color>
+    <color name="category_reading">#FF9800</color>
+
+    <!-- ── Status Colors ──────────────────────────────────────────────────── -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+
+    <!-- ── Divider / Shadow ───────────────────────────────────────────────── -->
+    <color name="divider">#E8E8F0</color>
+    <color name="card_shadow">#1A000000</color>
+
+    <!-- ── Gradient Start / End ───────────────────────────────────────────── -->
+    <color name="gradient_start">#6C63FF</color>
+    <color name="gradient_end">#8B7CF7</color>
+
+    <!-- Required by Material Components -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <!-- Input Field Colors -->
+    <color name="input_text">#212121</color>
+    <color name="input_hint">#757575</color>
+    <color name="input_label">#6C63FF</color>
+</resources>
